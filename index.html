@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Lê Thành Huy – Sinh viên IT FPT Polytechnic. Hành trình học Web Dev: Frontend, Backend (PHP/MySQL), DevOps từ con số 0. Tìm kiếm cơ hội thực tập." />
+  <meta name="keywords" content="Lê Thành Huy, web developer, portfolio, FPT Polytechnic, frontend, backend, PHP, MySQL, DevOps" />
+  <meta name="author" content="Lê Thành Huy" />
+  <!-- Open Graph -->
+  <meta property="og:title" content="Lê Thành Huy | Hành Trình Web Dev" />
+  <meta property="og:description" content="Từ dòng HTML đầu tiên đến cấu hình server Linux – câu chuyện của một IT student." />
+  <meta property="og:type" content="website" />
+  <title>Lê Thành Huy | Hành Trình Web Dev — One Page One Story</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ========== HEADER / NAVIGATION ========== -->
+  <header class="site-header" id="site-header">
+    <nav class="navbar container">
+      <a href="#hero" class="logo" aria-label="Trang chủ">LT<span class="logo-dot">.</span>HUY</a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#journey" class="nav-link">Hành Trình</a></li>
+        <li><a href="#projects" class="nav-link">Dự Án</a></li>
+        <li><a href="#skills" class="nav-link">Kỹ Năng</a></li>
+        <li><a href="#about" class="nav-link">Về Tôi</a></li>
+        <li><a href="#contact-cta" class="btn btn-primary nav-cta">Kết Nối Ngay</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Mở menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section id="hero" class="hero-section">
+    <canvas id="three-canvas"></canvas>
+
+    <div class="container hero-content">
+      <p class="hero-tag">// ONE PAGE · ONE STORY · Lê Thành Huy · FPT Polytechnic 2026</p>
+      <h1 class="hero-headline">Tôi đang xây dựng<br />tương lai từ<br /><span class="accent-text" id="typed-text"></span><span class="cursor" id="cursor">|</span></h1>
+      <p class="hero-sub">Câu chuyện của một sinh viên IT — từ dòng HTML đầu tiên đến cấu hình máy chủ Linux thực chiến, qua 3 lớp kiến trúc Web không thể thiếu.</p>
+      <div class="hero-ctas">
+        <a href="#journey" class="btn btn-primary">Đọc Câu Chuyện</a>
+        <a href="#contact-cta" class="btn btn-ghost">Liên Hệ Tôi</a>
+      </div>
+      <div class="hero-stats" aria-label="Thống kê nhanh">
+        <div class="stat-badge"><span class="stat-num">3+</span><span class="stat-label">Năm tự học</span></div>
+        <div class="stat-badge"><span class="stat-num">5+</span><span class="stat-label">Dự án thực chiến</span></div>
+        <div class="stat-badge"><span class="stat-num">3</span><span class="stat-label">Lớp kiến trúc</span></div>
+      </div>
+    </div>
+
+    <div class="hero-visual" aria-hidden="true">
+      <div class="code-snippet"><pre>const developer = {
+  name: "Lê Thành Huy",
+  school: "FPT Polytechnic TH",
+  stack: ["Frontend","Backend","DevOps"],
+  passion: "Biến ý tưởng → sản phẩm",
+  status: "Open to Internship 🚀"
+};</pre></div>
+    </div>
+
+    <div class="hero-scroll-hint">
+      <span>Cuộn để khám phá hành trình</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ========== STORY DIVIDER (Opening → Development) ========== -->
+  <div class="story-divider">
+    <div class="container">
+      <p class="divider-text">// MỞ ĐẦU — Một câu hỏi thay đổi tất cả: "Website được tạo ra như thế nào?"</p>
+    </div>
+  </div>
+
+  <!-- ========== JOURNEY / TIMELINE SECTION ========== -->
+  <section id="journey" class="journey-section">
+    <div class="container">
+      <div class="section-header reveal-item">
+        <span class="section-tag">// 01_HÀNH_TRÌNH</span>
+        <h2 class="section-title">Câu Chuyện 3 Giai Đoạn</h2>
+        <p class="section-sub">Mỗi giai đoạn là một chương của câu chuyện – từ giao diện người dùng, đến logic máy chủ, rồi vận hành hệ thống.</p>
+      </div>
+
+      <div class="timeline">
+        <article class="timeline-item reveal-item" data-side="left">
+          <div class="timeline-marker">
+            <span class="marker-icon">&#60;/&#62;</span>
+          </div>
+          <div class="timeline-content">
+            <span class="timeline-tag">Giai Đoạn 01 · 2023 · MỞ ĐẦU</span>
+            <h3 class="timeline-title">Frontend Development</h3>
+            <p class="timeline-desc">Câu chuyện bắt đầu từ một trang HTML trắng tinh. Tôi học cách biến những dòng code thô ráp thành giao diện đẹp — làm chủ Box Model, Flexbox, Grid và tư duy Responsive Design từ mobile-first.</p>
+            <ul class="tech-pills">
+              <li>HTML5 Semantic</li>
+              <li>CSS3 / Flexbox / Grid</li>
+              <li>Vanilla JavaScript (ES6+)</li>
+              <li>Responsive Design</li>
+              <li>DOM Manipulation</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="timeline-item reveal-item" data-side="right">
+          <div class="timeline-marker accent-marker">
+            <span class="marker-icon">&#123;&#125;</span>
+          </div>
+          <div class="timeline-content accent-content">
+            <span class="timeline-tag">Giai Đoạn 02 · 2024 · PHÁT TRIỂN</span>
+            <h3 class="timeline-title">Backend & Database Design</h3>
+            <p class="timeline-desc">Giao diện đẹp mà không có dữ liệu thì vô nghĩa. Tôi đào sâu vào PHP MVC, thiết kế schema CSDL quan hệ chuẩn 3NF và học cách bảo mật luồng thông tin từ client đến server.</p>
+            <ul class="tech-pills">
+              <li>PHP 8 (MVC Pattern)</li>
+              <li>MySQL / SQL Design (3NF)</li>
+              <li>RESTful API</li>
+              <li>Session & Auth Security</li>
+              <li>ER Diagram & Normalization</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="timeline-item reveal-item" data-side="left">
+          <div class="timeline-marker">
+            <span class="marker-icon">&#8650;</span>
+          </div>
+          <div class="timeline-content">
+            <span class="timeline-tag">Giai Đoạn 03 · 2025 · KẾT THÚC</span>
+            <h3 class="timeline-title">DevOps & Deployment</h3>
+            <p class="timeline-desc">Sản phẩm chỉ thực sự tồn tại khi nó online. Tôi học cách đưa code lên internet — cấu hình server Linux từ đầu, dựng Nginx, lấy SSL và thiết lập pipeline tự động hóa.</p>
+            <ul class="tech-pills">
+              <li>Git / GitHub Flow</li>
+              <li>Linux CLI / Ubuntu</li>
+              <li>Docker / Nginx</li>
+              <li>Vercel / Cloud Deploy</li>
+              <li>SSL / Cloudflare CDN</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== STORY DIVIDER (Development → Conclusion) ========== -->
+  <div class="story-divider story-divider--alt">
+    <div class="container">
+      <p class="divider-text">// PHÁT TRIỂN — Những sản phẩm được sinh ra từ sự tò mò và vấp ngã.</p>
+    </div>
+  </div>
+
+  <!-- ========== PROJECTS SECTION ========== -->
+  <section id="projects" class="projects-section">
+    <div class="container">
+      <div class="section-header reveal-item">
+        <span class="section-tag">// 02_DỰ_ÁN</span>
+        <h2 class="section-title">Sản Phẩm Thực Chiến</h2>
+        <p class="section-sub">Mỗi project là một bài học — click để xem chi tiết công nghệ và câu chuyện đằng sau.</p>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card tilt-card reveal-item" id="card-1"
+          data-title="NEM Food Delivery"
+          data-tag="Fullstack PHP App"
+          data-tech="PHP 8 · MySQL · Session Auth · CSS Grid · MVC Pattern"
+          data-desc="Ứng dụng đặt đồ ăn trực tuyến với xác thực người dùng bảo mật, quản lý đơn hàng thực thời, bảng điều khiển Admin CRUD đầy đủ. Database thiết kế 3NF với 8 bảng quan hệ. Đây là dự án thực chiến Fullstack đầu tiên tôi hoàn thành."
+          data-color="#ff6b35">
+          <div class="card-visual" style="background: linear-gradient(135deg, #1a0a00, #3d1500);">
+            <span class="card-icon">🍜</span>
+            <span class="card-badge">PHP + MySQL</span>
+          </div>
+          <div class="card-body">
+            <h3>NEM Food Delivery</h3>
+            <p>Hệ thống đặt đồ ăn Fullstack với MVC Architecture & Database Design chuẩn 3NF.</p>
+            <span class="card-cta">Xem Chi Tiết →</span>
+          </div>
+        </article>
+
+        <article class="project-card tilt-card reveal-item" id="card-2"
+          data-title="Portfolio Design System"
+          data-tag="Frontend Showcase"
+          data-tech="HTML5 · CSS3 Custom Properties · Vanilla JS · Three.js · IntersectionObserver"
+          data-desc="Trang portfolio cá nhân xây dựng từ đầu với phong cách Typographic Brutalism. CSS Grid bất đối xứng, Three.js cho hiệu ứng 3D, IntersectionObserver scroll animations. Chính là trang bạn đang xem!"
+          data-color="#e8ff45">
+          <div class="card-visual" style="background: linear-gradient(135deg, #0a1a00, #1a2d00);">
+            <span class="card-icon">⚡</span>
+            <span class="card-badge">Vanilla JS</span>
+          </div>
+          <div class="card-body">
+            <h3>Portfolio Design System</h3>
+            <p>Giao diện cá nhân tự thiết kế, không template, hiệu ứng 3D thuần JS.</p>
+            <span class="card-cta">Xem Chi Tiết →</span>
+          </div>
+        </article>
+
+        <article class="project-card tilt-card reveal-item" id="card-3"
+          data-title="SQL Schema Designer"
+          data-tag="Backend / Database"
+          data-tech="MySQL · ER Diagram · Normalization (3NF) · Indexes · Stored Procedures"
+          data-desc="Thiết kế và chuẩn hóa CSDL quan hệ cho hệ thống thương mại điện tử. Viết stored procedures, tối ưu truy vấn JOIN phức tạp và xây dựng indexing strategy giảm query time 70%."
+          data-color="#4ade80">
+          <div class="card-visual" style="background: linear-gradient(135deg, #001a0a, #002d15);">
+            <span class="card-icon">🗄️</span>
+            <span class="card-badge">Database</span>
+          </div>
+          <div class="card-body">
+            <h3>SQL Schema Design</h3>
+            <p>Thiết kế CSDL quan hệ chuẩn 3NF, tối ưu hiệu năng truy vấn thực chiến.</p>
+            <span class="card-cta">Xem Chi Tiết →</span>
+          </div>
+        </article>
+
+        <article class="project-card tilt-card reveal-item" id="card-4"
+          data-title="E-Shop JavaScript"
+          data-tag="Frontend / JS Logic"
+          data-tech="HTML5 · CSS3 · Vanilla JS · LocalStorage API · Form Validation"
+          data-desc="Website bán hàng với giỏ hàng LocalStorage, bộ lọc sản phẩm động, tìm kiếm real-time và form checkout validation đầy đủ. Đây là bài tập lớn môn Web thể hiện khả năng làm chủ DOM hoàn toàn."
+          data-color="#60a5fa">
+          <div class="card-visual" style="background: linear-gradient(135deg, #00051a, #000f3d);">
+            <span class="card-icon">🛒</span>
+            <span class="card-badge">LocalStorage</span>
+          </div>
+          <div class="card-body">
+            <h3>E-Shop JS Assignment</h3>
+            <p>Trang mua sắm với cart, filter và checkout bằng Vanilla JS thuần.</p>
+            <span class="card-cta">Xem Chi Tiết →</span>
+          </div>
+        </article>
+
+        <article class="project-card project-card--wide tilt-card reveal-item" id="card-5"
+          data-title="Linux Server + Nginx Config"
+          data-tag="DevOps / Infrastructure"
+          data-tech="Ubuntu 22.04 · Nginx Reverse Proxy · Certbot SSL · Cloudflare CDN · UFW Firewall · SSH"
+          data-desc="Cấu hình toàn bộ máy chủ Ubuntu từ đầu: Nginx làm reverse proxy, SSL miễn phí bằng Certbot, Cloudflare CDN cho tốc độ tải cao, và bảo mật server bằng UFW firewall. Học được nhiều nhất từ những lần server crash!"
+          data-color="#f59e0b">
+          <div class="card-visual wide-visual" style="background: linear-gradient(135deg, #1a1200, #3d2800);">
+            <span class="card-icon">🖥️</span>
+            <span class="card-badge">DevOps</span>
+          </div>
+          <div class="card-body">
+            <h3>Linux Server Setup</h3>
+            <p>Tự tay dựng máy chủ Linux thực chiến: Nginx + SSL + Cloudflare CDN + Firewall.</p>
+            <span class="card-cta">Xem Chi Tiết →</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS SECTION ========== -->
+  <section id="skills" class="skills-section">
+    <div class="container">
+      <div class="section-header reveal-item">
+        <span class="section-tag">// 03_KỸ_NĂNG</span>
+        <h2 class="section-title">Tech Stack & Kỹ Năng</h2>
+        <p class="section-sub">Các công nghệ tôi đã làm việc thực tế, không chỉ "đọc qua".</p>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-block reveal-item">
+          <h3 class="skill-block-title"><span class="skill-block-icon">🎨</span> Frontend</h3>
+          <div class="skill-bars">
+            <div class="skill-bar-item">
+              <div class="skill-bar-info"><span>HTML5 & CSS3</span><span class="skill-pct">90%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="90"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-info"><span>Vanilla JavaScript</span><span class="skill-pct">75%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="75"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-info"><span>CSS Grid / Flexbox</span><span class="skill-pct">85%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="85"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-info"><span>Responsive Design</span><span class="skill-pct">80%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="80"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-block reveal-item">
+          <h3 class="skill-block-title"><span class="skill-block-icon">⚙️</span> Backend & Database</h3>
+          <div class="skill-bars">
+            <div class="skill-bar-item">
+              <div class="skill-bar-info"><span>PHP 8 (MVC)</span><span class="skill-pct">70%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="70"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-info"><span>MySQL / SQL Design</span><span class="skill-pct">75%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="75"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-info"><span>RESTful API Design</span><span class="skill-pct">65%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="65"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-info"><span>Database Normalization</span><span class="skill-pct">70%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="70"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-block reveal-item">
+          <h3 class="skill-block-title"><span class="skill-block-icon">🚀</span> DevOps & Tools</h3>
+          <div class="skill-bars">
+            <div class="skill-bar-item">
+              <div class="skill-bar-info"><span>Git / GitHub</span><span class="skill-pct">80%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="80"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-info"><span>Linux CLI</span><span class="skill-pct">60%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="60"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-info"><span>Nginx / Server Config</span><span class="skill-pct">55%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="55"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-info"><span>Docker (Đang học)</span><span class="skill-pct">40%</span></div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="40"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tools-list reveal-item">
+        <span class="section-tag" style="margin-bottom: 1rem; display: inline-block;">Công cụ thường dùng:</span>
+        <div class="tool-tags">
+          <span>VS Code</span><span>Git</span><span>Figma</span><span>Postman</span><span>MySQL Workbench</span>
+          <span>Linux Terminal</span><span>Chrome DevTools</span><span>Nginx</span><span>Vercel</span><span>ChatGPT</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ME SECTION ========== -->
+  <section id="about" class="about-section">
+    <div class="container about-inner">
+      <div class="about-text reveal-item">
+        <span class="section-tag">// 04_VỀ_TÔI</span>
+        <h2 class="section-title">Người Đứng Sau Code</h2>
+        <p>Xin chào, tôi là <strong>Lê Thành Huy</strong> — sinh viên IT FPT Polytechnic Thanh Hóa, đang trên hành trình chinh phục lập trình web theo cách của riêng mình.</p>
+        <br />
+        <p>Điều tôi học được không chỉ là cú pháp, mà còn là tư duy <strong>giải quyết vấn đề</strong>: tại sao một trang web cần cả Frontend lẫn Backend? Tại sao thiết kế Database kém lại phá hủy toàn bộ hệ thống? Tại sao DevOps lại quan trọng như chính code?</p>
+        <br />
+        <p>Tôi đang tìm kiếm <strong>cơ hội thực tập</strong> để áp dụng những gì đã học vào thực tế, học hỏi từ đội ngũ chuyên nghiệp và tiếp tục phát triển.</p>
+
+        <div class="about-highlights">
+          <div class="highlight-item">
+            <span class="highlight-num">2023</span>
+            <span class="highlight-text">Bắt đầu học HTML/CSS</span>
+          </div>
+          <div class="highlight-item">
+            <span class="highlight-num">2024</span>
+            <span class="highlight-text">Thực chiến PHP & MySQL</span>
+          </div>
+          <div class="highlight-item">
+            <span class="highlight-num">2025</span>
+            <span class="highlight-text">Triển khai server Linux</span>
+          </div>
+          <div class="highlight-item">
+            <span class="highlight-num">2026</span>
+            <span class="highlight-text">Tìm kiếm cơ hội →</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-visual reveal-item">
+        <div class="about-card-3d" id="about-card">
+          <div class="about-card-inner">
+            <div class="about-card-front">
+              <div class="card-avatar">LH</div>
+              <p class="card-name">Lê Thành Huy</p>
+              <p class="card-role">Web Developer · IT Student</p>
+              <div class="card-divider"></div>
+              <p class="card-motto">"Code như viết nhật ký — mỗi dự án là một câu chuyện."</p>
+              <p style="font-size:0.75rem; color: var(--color-fg-muted); margin-top: 0.5rem;">Hover để xem thông tin liên hệ →</p>
+            </div>
+            <div class="about-card-back">
+              <p class="card-back-title">// CONTACT_INFO</p>
+              <p>📧 lethanhuy@fpt.edu.vn</p>
+              <p>🔗 github.com/lethanhuy</p>
+              <p>📍 Thanh Hóa, Việt Nam</p>
+              <p>🏫 FPT Polytechnic Thanh Hóa</p>
+              <div class="card-divider"></div>
+              <p style="font-size:0.8rem; color: var(--color-accent);">Open to Internship 🚀</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== QUOTE / INSPIRATION SECTION ========== -->
+  <section class="quote-section">
+    <div class="container">
+      <blockquote class="big-quote reveal-item">
+        <p>"The best way to learn to code is to just start building something — anything."</p>
+        <cite>— Lê Thành Huy, sau 3 năm tự học</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- ========== CTA SECTION (Kết thúc câu chuyện — Lời kêu gọi) ========== -->
+  <section id="contact-cta" class="cta-section">
+    <div class="container">
+      <div class="cta-inner reveal-item">
+        <div class="cta-text">
+          <span class="section-tag">// KẾT_THÚC — VÀ MỘT CHƯƠNG MỚI BẮT ĐẦU</span>
+          <h2 class="cta-title">Bạn có một dự án?<br />Hãy cùng tôi xây dựng nó.</h2>
+          <p class="cta-sub">Tôi đang tìm kiếm cơ hội thực tập hoặc hợp tác dự án freelance. Nếu bạn nghĩ chúng ta có thể làm việc cùng nhau — hãy gửi tin nhắn!</p>
+        </div>
+
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="cf-name">Tên của bạn <span class="required">*</span></label>
+              <input type="text" id="cf-name" name="name" required placeholder="Nguyễn Văn A" autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <label for="cf-email">Email <span class="required">*</span></label>
+              <input type="email" id="cf-email" name="email" required placeholder="email@example.com" autocomplete="email" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="cf-subject">Chủ đề</label>
+            <input type="text" id="cf-subject" name="subject" placeholder="Cơ hội thực tập / Dự án hợp tác..." />
+          </div>
+          <div class="form-group">
+            <label for="cf-message">Tin nhắn <span class="required">*</span></label>
+            <textarea id="cf-message" name="message" rows="4" required placeholder="Xin chào Huy, tôi muốn..."></textarea>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary btn-submit" id="form-submit-btn">
+              <span class="btn-text">Gửi Tin Nhắn</span>
+              <span class="btn-icon">→</span>
+            </button>
+            <div class="form-success" id="form-success" aria-live="polite"></div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer" id="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="logo">LT<span class="logo-dot">.</span>HUY</p>
+        <p class="footer-tagline">Học để làm. Làm để hiểu. Hiểu để dạy lại.</p>
+      </div>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="mailto:lethanhuy@fpt.edu.vn">Email</a>
+        <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </nav>
+      <p class="footer-copy">© 2026 Lê Thành Huy · Tự code từ đầu · FPT Polytechnic Thanh Hóa</p>
+    </div>
+  </footer>
+
+  <!-- ========== PROJECT MODAL ========== -->
+  <div class="modal-overlay" id="modal-overlay" aria-hidden="true">
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" id="modal-close" aria-label="Đóng">✕</button>
+      <div class="modal-body">
+        <span class="modal-project-tag" id="modal-tag"></span>
+        <h2 class="modal-title" id="modal-title"></h2>
+        <p class="modal-desc" id="modal-desc"></p>
+        <div class="modal-tech">
+          <span class="modal-tech-label">Tech Stack:</span>
+          <span class="modal-tech-value" id="modal-tech"></span>
+        </div>
+        <div class="modal-actions">
+          <a href="#" class="btn btn-primary">Live Demo</a>
+          <a href="https://github.com" target="_blank" class="btn btn-ghost">GitHub Repo</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
